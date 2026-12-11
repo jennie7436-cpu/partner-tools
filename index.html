@@ -68,12 +68,13 @@
 <div class="toast" id="toast"></div>
 <script>
 (function(){
-  const D = {"updated":"2026-12-11","groups":[{"id":"lecture","title":"강의","emoji":"🌿","items":[{"name":"아로마 제안서 작성기","desc":"강의할 기관과 강의 종류를 고르면 제안서가 완성돼요. PDF·한글 파일로 받거나 메일로 보낼 수 있어요.","url":"https://aroma-proposal.netlify.app/","gate":"member"},{"name":"견적서 · 거래명세서","desc":"내 사업자 정보와 품목을 넣으면 견적서·거래명세서를 PDF·한글 파일로 만들어 줘요.","url":"https://jennie7436-cpu.github.io/quote/","gate":"member"}]},{"id":"business","title":"사업","emoji":"💼","items":[{"name":"도테라 직급 계산기","desc":"내 볼륨을 넣으면 다음 직급까지 얼마나 남았는지 바로 알려 줘요.","url":"https://jennie7436-cpu.github.io/doterra-rank/","gate":"member"},{"name":"도테라 서류작성기","desc":"가입·주문·LRP·해지 등 도테라 서류를 화면에서 채우고 PDF로 받아요.","url":"https://jennie7436-cpu.github.io/doterra-forms/","gate":"member"}]},{"id":"common","title":"공통","emoji":"🏠","items":[{"name":"홈페이지 만들기","desc":"내 소개·사진·분위기를 넣으면 나만의 한 페이지 홈페이지를 만들어 줘요.","url":"https://jennie7436-cpu.github.io/homepage-maker/","gate":"member"}]}]};
+  const D = {"updated":"2026-12-11","groups":[{"id":"lecture","title":"강의","emoji":"🌿","items":[{"name":"아로마 제안서 작성기","desc":"강의할 기관과 강의 종류를 고르면 제안서가 완성돼요. PDF·한글 파일로 받거나 메일로 보낼 수 있어요.","url":"https://aroma-proposal.netlify.app/","gate":"member"},{"name":"견적서 · 거래명세서","desc":"내 사업자 정보와 품목을 넣으면 견적서·거래명세서를 PDF·한글 파일로 만들어 줘요.","url":"https://jennie7436-cpu.github.io/quote/","gate":"member"}]},{"id":"business","title":"사업","emoji":"💼","items":[{"name":"도테라 직급 계산기","desc":"내 볼륨을 넣으면 다음 직급까지 얼마나 남았는지 바로 알려 줘요.","url":"https://jennie7436-cpu.github.io/doterra-rank/","gate":"member"},{"name":"도테라 서류작성기","desc":"가입·주문·LRP·해지 등 도테라 서류를 화면에서 채우고 PDF로 받아요.","url":"https://jennie7436-cpu.github.io/doterra-forms/","gate":"member"},{"name":"함께 성장 노트","desc":"오늘 할 일과 목표, 고객 관리, 첫 90일 온보딩 체크, 오일 레시피까지 한곳에서 기록해요.","url":"https://claude.ai/artifact/J6PQMDrxH4mD8T3Ctt6bUR","gate":"open"}]},{"id":"common","title":"공통","emoji":"🏠","items":[{"name":"홈페이지 만들기","desc":"내 소개·사진·분위기를 넣으면 나만의 한 페이지 홈페이지를 만들어 줘요.","url":"https://jennie7436-cpu.github.io/homepage-maker/","gate":"member"}]}]};
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const GATE = {
     member: '🔒 성명·도테라 회원번호로 확인 후 사용 (명단에 없으면 승인 대기)',
-    code:   '🔑 대표님께 받은 승인 코드가 있어야 파일을 받을 수 있어요'
+    code:   '🔑 대표님께 받은 승인 코드가 있어야 파일을 받을 수 있어요',
+    open:   '🔓 링크로 바로 열려요. 처음에 오른쪽 위 \'내 정보\'를 넣고 시작해요'
   };
   let tab = 'all';
 
